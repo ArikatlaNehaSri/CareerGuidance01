@@ -1,0 +1,317 @@
+/* ================= GENERAL RESET ================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= LOGIN PAGE ================= */
+body.login-body {
+  display: block; /* override dashboard flex */
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.login-page {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: row;
+}
+
+/* LEFT PANEL */
+.login-page .left-panel {
+  width: 40%;
+  background: #f1f5f9;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  color: #1e293b; /* dark text */
+}
+
+.login-page .left-panel img.logo {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.login-page .left-panel h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+.login-page .left-panel p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #334155;
+}
+
+.login-page .left-panel h2 {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.login-page .left-panel h3 {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #1e293b;
+}
+
+/* Flip Card Container */
+.flip-card-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: white;
+  position: relative;
+  max-width: 100%;
+  color: #1e293b; /* dark text inside card */
+}
+
+.flip-card-inner {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.8s ease;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+/* Flipping effect */
+.flipped {
+  transform: rotateY(180deg);
+}
+
+/* Front & Back */
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form input,
+form select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+form button {
+  background: #1d4ed8;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+form button:hover {
+  background: #2563eb;
+}
+
+/* Role buttons */
+.role-select {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.role-select button {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #1d4ed8;
+  border-radius: 5px;
+  background: white;
+  color: #1d4ed8;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.role-select button.active {
+  background: #1d4ed8;
+  color: white;
+}
+
+/* Toggle link */
+.toggle-link {
+  color: #1d4ed8;
+  cursor: pointer;
+  font-weight: bold;
+}
+.toggle-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  background: #1e293b;
+  color: white;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* ================= DASHBOARD ================= */
+body.dashboard-body {
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1f2937; /* dark blue-gray */
+  color: #f8fafc; /* light text */
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  color: #f8fafc;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 5px;
+  color: #f8fafc;
+}
+
+.sidebar li:hover {
+  background-color: #374151; /* hover effect */
+}
+
+.sidebar .logout {
+  margin-top: 30px;
+  color: #ef4444; /* red logout */
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  color: #1e293b; /* dark text */
+}
+
+.main-content header h1 {
+  color: #111827;
+}
+
+.main-content header p {
+  color: #374151;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  background-color: #f9fafb; /* light card background */
+  color: #111827; /* dark text */
+}
+
+.card h3 {
+  margin: 0 0 5px;
+}
+
+/* Skills badges */
+.skill-badge {
+  display: inline-block;
+  background-color: #e5e7eb; /* light gray */
+  color: #111827;
+  padding: 3px 8px;
+  margin-right: 5px;
+  border-radius: 4px;
+}
+
+/* Hamburger button */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  color: #f8fafc;
+}
+
+/* Responsive dashboard */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px; /* hidden initially */
+    height: 100%;
+    width: 220px;
+    transition: left 0.3s ease;
+    z-index: 1000;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .main-content {
+    padding: 10px;
+  }
+
+  .sidebar ul {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .sidebar li {
+    margin-right: 10px;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,75 @@
+/* src/components/Header.css */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #1d4ed8;
+}
+
+.header-left p {
+  margin: 3px 0 0;
+  color: #555;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.search-bar {
+  position: relative;
+}
+
+.search-bar input {
+  padding: 7px 30px 7px 10px;
+  border-radius: 5px;
+  border: 1px solid #cbd5e1;
+}
+
+.search-icon {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+}
+
+.notifications {
+  position: relative;
+  cursor: pointer;
+}
+
+.bell-icon {
+  font-size: 22px;
+  color: #1d4ed8;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.profile-pic img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+}
+ 

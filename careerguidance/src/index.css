@@ -1,0 +1,188 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* APP CONTAINER */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* LOGIN PAGE WRAPPER */
+.login-page {
+  display: flex;
+  flex: 1;
+  gap: 50px; /* space between left panel and flip-card */
+  padding: 0;
+}
+
+/* LEFT PANEL - scrollable */
+.left-panel {
+  flex: 1;
+  max-height: 100vh;
+  overflow-y: auto; /* scrollable only */
+  padding: 20px;
+  background-color: #FF7F50;
+  color: #FFF5E1;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.left-panel .logo {
+  width: 100px; /* smaller logo */
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* HEADINGS */
+.left-panel h1 {
+  color: #0B3D91;
+  font-size: 32px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+.left-panel h2 {
+  color: #26466D;
+  font-size: 24px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+.left-panel h3 {
+  color: #001F54;
+  font-size: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* PARAGRAPHS */
+.left-panel p {
+  color: #FFF5E1;
+  font-size: 16px;
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+  margin-bottom: 10px;
+}
+
+.left-panel p.italic-quote {
+  font-style: italic;
+  font-size: 18px;
+}
+
+/* IMAGES FLEX */
+.images-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.images-container img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* FLIP-CARD LOGIN */
+.flip-card {
+  width: 400px;
+  max-width: 90%;
+  margin: 20px auto; /* top margin to keep login at top */
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  backface-visibility: hidden;
+  background-color: #f0f2f5;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* INPUTS AND BUTTONS */
+.flip-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.flip-card button {
+  padding: 10px;
+  width: 100%;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.flip-card button:hover {
+  background-color: #357ab8;
+}
+
+/* TOGGLE LINKS */
+.toggle-link {
+  color: #4a90e2;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.toggle-link:hover {
+  color: #357ab8;
+}
+
+/* ROLE SELECTION BUTTONS */
+.role-select {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.role-select button {
+  padding: 8px 15px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+}
+
+.role-select button:hover {
+  background-color: #45a049;
+}
+
+/* FIXED FOOTER */
+.footer {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 12px;
+  font-size: 0.9em;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 100;
+}

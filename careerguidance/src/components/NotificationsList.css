@@ -1,0 +1,19 @@
+/* NotificationsList.css */
+.notifications-list {
+  list-style: none;
+  padding: 0;
+}
+
+.notifications-list li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+}
+
+.notifications-list li button {
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+}

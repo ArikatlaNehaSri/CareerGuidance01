@@ -1,0 +1,25 @@
+.role-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.role-container h2 {
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.role-container button {
+  padding: 15px 30px;
+  margin: 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  transition: background 0.3s;
+}
+
+.role-container button:hover {
+  background-color: #45a049;
+}

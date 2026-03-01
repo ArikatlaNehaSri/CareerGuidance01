@@ -1,0 +1,38 @@
+.auth-layout-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.auth-layout {
+  display: flex;
+  flex: 1;
+}
+
+.left-panel-wrapper {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.right-panel-wrapper {
+  width: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: linear-gradient(135deg,#f0f2f5,#d9e4f5);
+}
+
+.footer {
+  text-align: center;
+  background: #333;
+  color: #fff;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .auth-layout{flex-direction:column;}
+  .right-panel-wrapper{width:100%;padding:20px;}
+}
